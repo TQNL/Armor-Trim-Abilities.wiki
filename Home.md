@@ -198,4 +198,5 @@ gives these effects to all players within 128 blocks:
 *  haste I
 *  strength I
 *   regeneration I
+
 single piece abilities from the individual Trail Ruins Armor Trims are retained
