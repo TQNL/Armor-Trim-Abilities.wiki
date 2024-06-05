@@ -180,7 +180,7 @@ Players donning the Raiser Armor Trim could possess enhanced leadership abilitie
 ## Shaper
 As the name implies, the Shaper Armor Trim includes the lines that kind of follow the shape of the armor piece. That is best noticeable on the sleeves of the chestplate, where the lines go against the edges of the armor. You may find this smithing template by excavating the suspicious gravel blocks in the trail ruins structures.
 Players wearing the Shaper Armor Trim could have unique building abilities. Perhaps they could craft certain decorative blocks more efficiently, create intricate patterns with ease, or even have access to advanced building tools. This Trim would reflect the wearer's artistic and creative prowess, connecting them with the game's building mechanics.
-* Base: You get a bundle that won’t be removed like other items (free bundles)
+* Base: You get a bundle that won’t be removed like other items (free bundles) using /trigger get_bundle
 * Full set: combination of all trail ruin trims
 
 ## Host
