@@ -36,7 +36,7 @@ A sister Data Pack that makes Sentry, Dune, Vex, Wild, Spire and the Trail Ruins
 Shipwrecks are submerged structures that can be found in oceans, rivers, and beaches. Shipwrecks come in different shapes and sizes, and they usually contain multiple chests with valuable loot. The loot inside shipwrecks includes various items such as emeralds, iron ingots, gold ingots, enchanted books, food, and other useful supplies. Exploring shipwrecks can be both thrilling and rewarding, but players need to be cautious of drowning and hostile underwater mobs. Treasure maps can be found that lead to treasure chests.
 
 Base:
-* Boat gets frost walker 0.5 (too OP?)
+* (Chest) Boats basically get frost walker 0.5
 
 Full set:
 * Extra luck (hard to balance and not based on each other’s systems)
