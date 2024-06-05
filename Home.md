@@ -45,7 +45,7 @@ Full set:
   * Mining: 50% of the time extra drop (about fortune 4)
   * Entities (limited functionality): chances are like 1 higher looting level. Affected items: wither skeleton skulls, copper ingots, rabbits feet, gold ingots.
   * Archaeology:
-    * Chances of sherds and sniffer eggs proportionally more
+    * Chances of sherds and sniffer eggs proportionally more (weight increased by 1)
     * Trail ruins unaffected*
   * Luck events not tied to the player, but instead to mobs or the world, aren’t changed. For example: trail ruins, villager gifts, cat gifts, sniffer digging and bartering.
 
