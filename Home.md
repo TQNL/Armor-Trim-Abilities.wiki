@@ -174,7 +174,7 @@ You can obtain the Wayfinder Armor Trims only in the trail ruins structure in Mi
 ## Raiser
 This particular Armor Trim is another one from the set found only by brushing suspicious gravel blocks in the trail ruins in Minecraft. While wearing armor with this template you can look really grumpy with those raised eyebrows, but also rather fancy with the one-pixel diagonal lines across the chest piece and boots.
 Players donning the Raiser Armor Trim could possess enhanced leadership abilities. Perhaps they could inspire nearby NPCs to work more efficiently or influence the behavior of passive mobs in their vicinity.
-* Base: villagers can now restock unlimited, instead of 2 times a day. In practise they only restock like 5 times a day though. works if they are within 32 blocks of you. This bonus also grants then speed II for 10 minutes to help with things like farming.
+* Base: villagers can now restock unlimited, instead of 2 times a day. In practise they only restock like 5 times a day though. works if they are within 32 blocks of you. This bonus also grants them speed II for 10 minutes to help with things like farming.
 * Full set: combination of all trail ruin trims
 
 ## Shaper
