@@ -129,7 +129,7 @@ Full set:
 * Falling from at least 14 blocks gives you OP loot
 
 ## Vex
-Woodland Mansions: aA rare structure found in dark forest biomes. These massive structures house Illagers, including Vindicators, Evokers, and other hostile mobs. Adventurous players who conquer Woodland Mansions are rewarded with valuable loot, including the Totem of Undying. These impressive structures are the perfect challenge for experienced players seeking formidable adversaries and rich rewards.
+Woodland Mansions: A rare structure found in dark forest biomes. These massive structures house Illagers, including Vindicators, Evokers, and other hostile mobs. Adventurous players who conquer Woodland Mansions are rewarded with valuable loot, including the Totem of Undying. These impressive structures are the perfect challenge for experienced players seeking formidable adversaries and rich rewards.
 
 Base:
 * Jump boost III and Slow Falling I
