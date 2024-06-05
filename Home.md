@@ -113,6 +113,7 @@ Full set:
 Item given
 
 | Item given | Quantity | Chance |
+| -- | -- | -- |
 | Soul Speed III | 1 | 6,02% |
 | Potion of Fire Resistance | 1 | 9,64% |
 | Ender Pearl | 2–4 | 12,05% |
