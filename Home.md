@@ -87,7 +87,7 @@ Full set:
 Pillager Outpost: a land-based structure inhabited by hostile pillagers and their leader, the Pillager Captain. Players can find crossbows, emeralds, and the ominous Bad Omen status effect here. The Pillager Outpost is a land-based structure found in various biomes, typically in plains, savannas, and taigas. It consists of a tall watchtower, surrounded by a wooden palisade fence.
 
 Base:
-* Spawn 5 pillagers on the last entity that attacked you to help you. The pillagers die when its dead of lost contact with the pillagers.
+* Spawn 5 pillagers on the last entity that attacked you to help you. The pillagers die when it's dead or lost contact with the pillagers.
 
 Full set:
 * Unbreakable crossbow with Multishot and Piercing 4
