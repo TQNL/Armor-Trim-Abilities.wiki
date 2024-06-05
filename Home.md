@@ -57,7 +57,7 @@ Base:
 * Saturation 1 for 4 ticks every 5 minutes (like eating an apple but with massive saturation and thuss regeneration)
 
 Full set:
-* Explosion that won’t damage you (excluding fall damage) when you fall from 12 blocks high or more.
+* Explosion that won’t damage you (excluding fall damage) when you fall from 14 blocks high or more.
 
 ## Eye
 Strongholds are complex and vast underground structures that contain an End Portal. These fortresses are crucial for players seeking to reach the End dimension and confront the powerful Ender Dragon. Exploring strongholds requires players to navigate labyrinthine corridors and solve puzzles to access the End Portal Room. The journey to the stronghold's core adds an element of mystery and adventure to the game, culminating in a climactic battle against the Ender Dragon.
