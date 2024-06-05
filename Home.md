@@ -191,10 +191,11 @@ Players with the Host Armor Trim could possess enhanced communication abilities.
 
 ## Ascendant
 The Ascendant combines the unique attributes of the four Trail Ruins Armor Trims to become a powerful and influential figure in the Minecraft world. They excel in exploration, protection, creativity, and diplomacy, leaving a lasting impact on the gameplay experience and lore of the game.
-* Full set (all four Trail Ruins Armor Trims): 
+
+Full set (all four Trail Ruins Armor Trims): 
 gives these effects to all players within 128 blocks:
 *  speed I
 *  haste I
 *  strength I
 *   regeneration I
-* single piece abilities from the individual Trail Ruins Armor Trims are retained
+single piece abilities from the individual Trail Ruins Armor Trims are retained
