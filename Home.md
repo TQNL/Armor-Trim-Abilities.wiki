@@ -168,33 +168,33 @@ Full set:
 
 ## Wayfinder
 You can obtain the Wayfinder Armor Trims only in the trail ruins structure in Minecraft. It is one of the treasures that have been left by the ancient civilizations and you can dig them out of the suspicious gravel blocks using the brush. The player with this trim looks as if they have goggles on to help them find the way in a sand storm perhaps (pun intended). The rest of the armor pieces are covered with zig-zag stripes.
-Base: you can write any /locate command in a book and then with /trigger find_way you get the distance from that of what you have written (hold the book in your hand). Make sure to not write a / in the book and to write the command correctly. The process does spawn a command block at your feet for 0.1 seconds, so don’t stand in an important block.
-Full set: combination of all trail ruin trims
+* Base: you can write any /locate command in a book and then with /trigger find_way you get the distance from that of what you have written (hold the book in your hand). Make sure to not write a / in the book and to write the command correctly. The process does spawn a command block at your feet for 0.1 seconds, so don’t stand in an important block.
+* Full set: combination of all trail ruin trims
 
 ## Raiser
 This particular Armor Trim is another one from the set found only by brushing suspicious gravel blocks in the trail ruins in Minecraft. While wearing armor with this template you can look really grumpy with those raised eyebrows, but also rather fancy with the one-pixel diagonal lines across the chest piece and boots.
 Players donning the Raiser Armor Trim could possess enhanced leadership abilities. Perhaps they could inspire nearby NPCs to work more efficiently or influence the behavior of passive mobs in their vicinity.
-Base: villagers can now restock unlimited, instead of 2 times a day. In practise they only restock like 5 times a day though. works if they are within 32 blocks of you. This bonus also grants then speed II for 10 minutes to help with things like farming.
-Full set: combination of all trail ruin trims
+* Base: villagers can now restock unlimited, instead of 2 times a day. In practise they only restock like 5 times a day though. works if they are within 32 blocks of you. This bonus also grants then speed II for 10 minutes to help with things like farming.
+* Full set: combination of all trail ruin trims
 
 ## Shaper
 As the name implies, the Shaper Armor Trim includes the lines that kind of follow the shape of the armor piece. That is best noticeable on the sleeves of the chestplate, where the lines go against the edges of the armor. You may find this smithing template by excavating the suspicious gravel blocks in the trail ruins structures.
 Players wearing the Shaper Armor Trim could have unique building abilities. Perhaps they could craft certain decorative blocks more efficiently, create intricate patterns with ease, or even have access to advanced building tools. This Trim would reflect the wearer's artistic and creative prowess, connecting them with the game's building mechanics.
-Base: You get a bundle that won’t be removed like other items (free bundles)
-Full set: combination of all trail ruin trims
+* Base: You get a bundle that won’t be removed like other items (free bundles)
+* Full set: combination of all trail ruin trims
 
 ## Host
 The Host Armor Trim is possibly one of the plainest armor trim designs we have. However, that doesn’t mean it’s bad or ugly, it just shows that even though it’s fairly simple, perhaps in combination with other armor trims, it can be a perfect match. You can also find this armor trim by brushing the suspicious gravel in the trail ruins.
 Players with the Host Armor Trim could possess enhanced communication abilities. They might be able to interact more effectively with NPCs, gain discounts from village traders, or have a passive effect that reduces hostility from certain mobs. This Trim would embody the spirit of hospitality and diplomacy, facilitating interaction and cooperation.
-Base: Hero of the Village V
-Full set: combination of all trail ruin trims
+* Base: Hero of the Village V
+* Full set: combination of all trail ruin trims
 
 ## Ascendant
 The Ascendant combines the unique attributes of the four Trail Ruins Armor Trims to become a powerful and influential figure in the Minecraft world. They excel in exploration, protection, creativity, and diplomacy, leaving a lasting impact on the gameplay experience and lore of the game.
-Full set (all four Trail Ruins Armor Trims)
-: give these effects to all players within 128 blocks:
-* speed I
-* haste I
-* strength I
-* regeneration I
+> Full set (all four Trail Ruins Armor Trims)
+> : give these effects to all players within 128 blocks:
+> * speed I
+> * haste I
+> * strength I
+> * regeneration I
 single piece abilities from the individual Trail Ruins Armor Trims are retained
