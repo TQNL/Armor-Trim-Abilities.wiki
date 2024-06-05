@@ -163,7 +163,8 @@ Base:
 * Tells you what genes the closest panda has (within 50 blocks of a panda). /trigger panda_genes
 
 Full set:
-* If above sea level, on a land biome, in the overworld and sprinting, you get teleported to the highest block in front if you. This results in choppy looking movement but good navigation through rough terrain.
+* 1.20.5+: Players can instantly climb up and down 10 blocks and the point at which you starting taking fall damage is now at 10 blocks (default is 4).
+* _1.20.4-: If above sea level, on a land biome, in the overworld and sprinting, you get teleported to the highest block in front if you. This results in choppy looking movement but good navigation through rough terrain._
 
 ## Wayfinder
 You can obtain the Wayfinder Armor Trims only in the trail ruins structure in Minecraft. It is one of the treasures that have been left by the ancient civilizations and you can dig them out of the suspicious gravel blocks using the brush. The player with this trim looks as if they have goggles on to help them find the way in a sand storm perhaps (pun intended). The rest of the armor pieces are covered with zig-zag stripes.
