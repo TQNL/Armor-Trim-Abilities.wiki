@@ -18,6 +18,8 @@
 | 14 | Shaper Armor Trim | Trail ruins |
 | 15 | Host Armor Trim | Trail ruins |
 | 16 | Raiser Armor Trim | Trail ruins |
+| 17 | Bolt Armor Trim | Trial chambers |
+| 18 | Flow Armor Trim | Trial chambers |
 
 1-3 trims give the base power, 4 trims/full set give full set power. Both abilities are mutually exclusive (mostly, exceptions like rib and snout). powers need to be balanced and may have some drawbacks, for example eye: base power takes ender pearl damage, but no fall damage (if you clutch); full set power takes no ender pearl damage, but does retain fall damage when falling while teleporting. You can remove any armor trim by throwing the armor on a grindstone (not in).
 If something went wrong (like you lost an effect after popping a totem) you can quickly take off and put on your armor to reboot the power, and the power will reboot when your armor takes damage.
@@ -200,3 +202,9 @@ gives these effects to all players within 128 blocks:
 *   regeneration I
 
 single piece abilities from the individual Trail Ruins Armor Trims are retained
+
+## Bolt
+The Trial Chambers are an underground structure offering scalable combat challenges. Made primarily of copper blocks and tuff bricks, these chambers house unique trial spawners, vaults, and the exclusive breeze mob, which drops breeze rods for crafting wind charges. Trial Chambers are also the only place to find the new bolt armor trim, obtainable by unlocking vaults scattered throughout. For added difficulty and richer rewards, players can trigger ominous trials with a Bad Omen, increasing spawner challenges. With procedurally generated layouts, each Trial Chamber promises a unique and thrilling adventure for players seeking exclusive loot and the prized bolt armor trim.
+
+## Flow
+The Trial Chambers are an underground structure offering scalable combat challenges. Made primarily of copper blocks and tuff bricks, these chambers house unique trial spawners, vaults, and the exclusive breeze mob, which drops breeze rods for crafting wind charges. Trial Chambers are the only place to find the new flow armor trim, obtainable by unlocking vaults scattered throughout. This armor trim has a unique connection to the breeze, embodying the wind-like essence of this formidable mob. For added difficulty and richer rewards, players can trigger ominous trials with a Bad Omen, increasing spawner challenges. With procedurally generated layouts, each Trial Chamber promises a unique and thrilling adventure for players seeking exclusive loot and the coveted flow armor trim.
