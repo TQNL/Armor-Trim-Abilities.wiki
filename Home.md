@@ -44,6 +44,8 @@ Full set:
 * Extra luck (hard to balance and not based on each other’s systems)
   * Fishing: extra drop
   * Chests: bonus rolls to 0.1, twice as many items on average
+    * also alters vaults
+    * _this data pack alters decorated pots in trial chamber corridors in a way that makes other data packs that alter trial chamber generation not work properly_
   * Mining: 50% of the time extra drop (about fortune 4)
   * Entities (limited functionality): chances are like 1 higher looting level. Affected items: wither skeleton skulls, copper ingots, rabbits feet, gold ingots.
   * Archaeology:
