@@ -49,7 +49,7 @@ Full set:
   * Archaeology:
     * Chances of sherds and sniffer eggs proportionally more (weights increased by 1)
     * Trail ruins unaffected*
-  * Luck events not tied to the player, but instead to mobs or the world, aren’t changed. For example: trail ruins, villager gifts, cat gifts, sniffer digging and bartering.
+  * *Luck events not tied to the player, but instead to mobs or the world, aren’t changed. For example: trail ruins, villager gifts, cat gifts, sniffer digging and bartering.
 
 ## Dune
 Desert Temple
