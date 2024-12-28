@@ -46,8 +46,8 @@ Full set:
   * Chests: bonus rolls to 0.1, twice as many items on average
     * also alters vaults
     * _this data pack alters decorated pots in trial chamber corridors in a way that makes other data packs that alter trial chamber generation not work properly_
-  * Mining: 50% of the time extra drop (about fortune 4)
-  * Entities (limited functionality): chances are like 1 higher looting level. Affected items: wither skeleton skulls, copper ingots, rabbits feet, gold ingots.
+  * Mining: tools act like their current fortune level + 1
+  * Entities: tools act like their current looting level + 1
   * Archaeology:
     * Chances of sherds and sniffer eggs proportionally more (weights increased by 1)
     * Trail ruins unaffected*
