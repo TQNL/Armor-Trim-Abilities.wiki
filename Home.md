@@ -1,4 +1,5 @@
 # Armor Trim Abilities Wiki
+*wiki is updated for most recent version of the data pack*
 
 | Nr. | Item (Smithing Template) | Structure |
 | -- | -- | -- |
