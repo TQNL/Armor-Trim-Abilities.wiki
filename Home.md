@@ -207,7 +207,33 @@ gives these effects to all players within 128 blocks:
 single piece abilities from the individual Trail Ruins Armor Trims are retained
 
 ## Bolt
-The Trial Chambers are an underground structure offering scalable combat challenges. Made primarily of copper blocks and tuff bricks, these chambers house unique trial spawners, vaults, and the exclusive breeze mob, which drops breeze rods for crafting wind charges. Trial Chambers are also the only place to find the new bolt armor trim, obtainable by unlocking vaults scattered throughout. For added difficulty and richer rewards, players can trigger ominous trials with a Bad Omen, increasing spawner challenges. With procedurally generated layouts, each Trial Chamber promises a unique and thrilling adventure for players seeking exclusive loot and the prized bolt armor trim.
+Deep beneath the Overworld, Trial Chambers await those seeking a test of strength and skill. Built from copper blocks and tuff bricks, these sprawling underground gauntlets house trial spawners, hidden vaults, and copper-based contraptions. A wave of danger courses through the corridors—particularly once a Bad Omen is triggered—forcing the bravest adventurers to fight their way to valuable treasures. Among these rewards is the coveted Bolt armor trim, an emblem of both combat mastery and copper craftsmanship.
+
+Base:
+* +0.5 Attack Damage per armor piece  
+  \> Each Bolt-trimmed piece grants a small but significant offensive boost, stacking up to +2 Attack Damage with a full partial set (4 pieces).  
+
+Full set:
+* Copper Oxidization Control  
+  \> Place any copper item with oxidized states into your personal 2×2 crafting grid to open a special menu.  
+  \> Select any oxidation level (from fresh copper to fully oxidized) to instantly transform the item.  
+  \> Incompatible with other mods/datapacks that alter the 2×2 inventory crafting grid.  
+  \> May produce “ghost items” if you close the inventory while this menu is active.  
+  \> Shift-clicking bypasses the menu, returning normal crafting behavior.  
+
+With the Bolt set fully equipped, you not only embody the combative spirit of the Trial Chambers but also gain unique control over copper’s oxidation, forging a bond between metal and might.
 
 ## Flow
-The Trial Chambers are an underground structure offering scalable combat challenges. Made primarily of copper blocks and tuff bricks, these chambers house unique trial spawners, vaults, and the exclusive breeze mob, which drops breeze rods for crafting wind charges. Trial Chambers are the only place to find the new flow armor trim, obtainable by unlocking vaults scattered throughout. This armor trim has a unique connection to the breeze, embodying the wind-like essence of this formidable mob. For added difficulty and richer rewards, players can trigger ominous trials with a Bad Omen, increasing spawner challenges. With procedurally generated layouts, each Trial Chamber promises a unique and thrilling adventure for players seeking exclusive loot and the coveted flow armor trim.
+The hush of air swirls through hidden passages in the Trial Chambers, carrying the whisper of a breeze mob’s power. These mysterious creatures drop breeze rods—rare resources used to craft wind charges. Through vault explorations and breezes bested, you can unlock the Flow armor trim: a design that channels the very essence of wind, granting unmatched mobility and aerial prowess.
+
+Base:
+* +3 Blocks of Safe Fall Distance per armor piece  
+  \> Each Flow-trimmed piece further cushions your descent, letting you drop from increasingly greater heights without taking damage.
+
+Full set:
+* Summon a Wind Charge Mount  
+  \> When fully equipped with Flow armor trim, summon a wind-charged “vehicle” with the stats of a maxed-out horse.  
+  \> It appears beneath you for swift travel and high jumps, embodying the power of the breeze.  
+  \> The Wind Charge despawns upon dismount, requiring you to re-equip any Flow-trimmed piece to call it again.
+
+From cushioning epic leaps to riding the untamed wind itself, the Flow armor trim proves that even the fiercest combatants can harness the gentle, yet unstoppable force of air.
