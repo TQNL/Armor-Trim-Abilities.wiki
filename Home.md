@@ -221,7 +221,7 @@ Full set:
   \> May produce “ghost items” if you close the inventory while this menu is active.  
   \> Shift-clicking bypasses the menu, returning normal crafting behavior.  
 
-![FullBoltAbility2](https://github.com/user-attachments/assets/a572877e-2292-4b94-a3f1-dc9235c2ccf4)
+![FullBoltAbility2 small](https://github.com/user-attachments/assets/399a82de-8766-4ccb-b75f-83b4018e17c0)
 
 With the Bolt set fully equipped, you not only embody the combative spirit of the Trial Chambers but also gain unique control over copper’s oxidation, forging a bond between metal and might.
 
