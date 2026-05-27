@@ -172,13 +172,13 @@ Full set:
 * _1.20.4-: If above sea level, on a land biome, in the overworld and sprinting, you get teleported to the highest block in front if you. This results in choppy looking movement but good navigation through rough terrain._
 
 ## Wayfinder
-You can obtain the Wayfinder Armor Trims only in the trail ruins structure in Minecraft. It is one of the treasures that have been left by the ancient civilizations and you can dig them out of the suspicious gravel blocks using the brush. The player with this trim looks as if they have goggles on to help them find the way in a sand storm perhaps (pun intended). The rest of the armor pieces are covered with zig-zag stripes.
+You can obtain the Wayfinder Armor Trims only in the trail ruins structure in Minecraft. It is one of the treasures that have been left by the ancient civilizations and you can dig them out of the suspicious gravel blocks using the brush. The player with this trim looks as if they have goggles on to help them find the way (pun intended). The rest of the armor pieces are covered with zig-zag stripes.
 * Base: you can write any /locate command in a book and then with /trigger find_way you get the distance from that of what you have written (hold the book in your hand). Make sure to not write a / in the book and to write the command correctly. The process does spawn a command block at your feet for 0.1 seconds, so don’t stand in an important block.
 * Full set: combination of all trail ruin trims
 
 ## Raiser
 This particular Armor Trim is another one from the set found only by brushing suspicious gravel blocks in the trail ruins in Minecraft. While wearing armor with this template you can look really grumpy with those raised eyebrows, but also rather fancy with the one-pixel diagonal lines across the chest piece and boots.
-Players donning the Raiser Armor Trim could possess enhanced leadership abilities. Perhaps they could inspire nearby NPCs to work more efficiently or influence the behavior of passive mobs in their vicinity.
+Players donning the Raiser Armor Trim could possess enhanced leadership abilities. Perhaps they could inspire nearby NPCs to work more efficiently.
 * Base: villagers can now restock unlimited, instead of 2 times a day. In practise they only restock like 5 times a day though. works if they are within 32 blocks of you. This bonus also grants them speed II for 10 minutes to help with things like farming.
 * Full set: combination of all trail ruin trims
 
@@ -190,7 +190,7 @@ Players wearing the Shaper Armor Trim could have unique building abilities. Perh
 
 ## Host
 The Host Armor Trim is possibly one of the plainest armor trim designs we have. However, that doesn’t mean it’s bad or ugly, it just shows that even though it’s fairly simple, perhaps in combination with other armor trims, it can be a perfect match. You can also find this armor trim by brushing the suspicious gravel in the trail ruins.
-Players with the Host Armor Trim could possess enhanced communication abilities. They might be able to interact more effectively with NPCs, gain discounts from village traders, or have a passive effect that reduces hostility from certain mobs. This Trim would embody the spirit of hospitality and diplomacy, facilitating interaction and cooperation.
+Players with the Host Armor Trim could possess enhanced communication abilities. They might be able to interact more effectively with NPCs, gain discounts from village traders. This Trim would embody the spirit of hospitality and diplomacy, facilitating interaction and cooperation.
 * Base: Hero of the Village V
 * Full set: combination of all trail ruin trims
 
