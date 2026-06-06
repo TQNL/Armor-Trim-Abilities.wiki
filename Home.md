@@ -30,7 +30,7 @@ The power only depends on the trim, not the material of the trim or the material
 A sister Data Pack that makes Sentry, Dune, Vex, Wild, Spire and the Trail Ruins Armor Trims more common.
 * Sentry: 1/4 chance from ravagers
 * Dune: 1/5 Chance from husks
-* Vex: 1/5 chance from evoker
+* Vex: 1/2 chance from evoker
 * Wild: 1/4 chance from pandas
 * Spire: from breaking the end crystals on the obsidian towers in the End
 * Trail Ruins Armor Trims: 1/4 chance from ANY suspicious sand and gravel
